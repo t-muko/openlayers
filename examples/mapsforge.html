@@ -1,0 +1,14 @@
+---
+layout: example.html
+title: Mapsforge Offline Map
+shortdesc: Rendering a Mapsforge binary map file.
+docs: >
+  [Mapsforge](https://github.com/mapsforge/mapsforge) binary map files are the
+  vector maps of many offline map apps. The `ol/source/Mapsforge` source reads
+  such a file with HTTP Range requests, so only the header, the tile index and
+  the visible tiles are downloaded. The file contains OSM tags but no styles;
+  this example styles water, green areas, buildings, roads and labels with a
+  style function.
+tags: "mapsforge, offline, vector tiles, openstreetmap"
+---
+<div id="map" class="map"></div>

@@ -1,0 +1,18 @@
+---
+layout: example.html
+title: Mapsforge Map From a File
+shortdesc: Rendering a Mapsforge map file picked by the user.
+docs: >
+  A Mapsforge source can read a map file from a `Blob`. Pick a `.map` file,
+  e.g. one of the maps on [download.mapsforge.org](https://download.mapsforge.org/maps/),
+  and it is rendered without uploading it anywhere: the file is read in the
+  browser, only the parts needed for the visible tiles. The same works for a
+  file stored in the Origin Private File System for offline use.
+tags: "mapsforge, offline, vector tiles, blob, file"
+---
+<div id="map" class="map"></div>
+<p>
+  <label for="file">Mapsforge map file (.map):</label>
+  <input id="file" type="file" accept=".map">
+  <span id="status"></span>
+</p>
