@@ -110,7 +110,7 @@ function style(feature, resolution) {
       roadLabel.getText().setText(props.name);
       styles.push(roadLabel);
     }
-  } else if (type === 'LineString' && props.railway) {
+  } else if (type === 'LineString' && props.railway && props.tunnel !== 'yes') {
     styles.push(
       cached(
         'railway',
